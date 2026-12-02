@@ -46,7 +46,7 @@ function lunch
 
     local autopatch_target="$TARGET_PRODUCT"
     case "$autopatch_target" in
-        hp_89c3|pvhk4)
+        hp_89c3|pvhk4|zendroid|zendroid_tablet)
             autopatch_target="caas"
             ;;
     esac
